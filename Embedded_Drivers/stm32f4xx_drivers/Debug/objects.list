@@ -1,0 +1,6 @@
+"./Src/008_spi_cmd_handling.o"
+"./Src/syscalls.o"
+"./Src/sysmem.o"
+"./Startup/startup_stm32f446retx.o"
+"./drivers/src/stm32f446xx_gpio_driver.o"
+"./drivers/src/stm32f446xx_spi.c_driver.o"

@@ -1,0 +1,7 @@
+../Src/008_spi_cmd_handling.c:64:6:SPI2_GPIOInits	1
+../Src/008_spi_cmd_handling.c:132:6:SPI2_Inits	1
+../Src/008_spi_cmd_handling.c:190:6:GPIO_ButtonInit	1
+../Src/008_spi_cmd_handling.c:232:6:delay	2
+../Src/008_spi_cmd_handling.c:237:9:SPI_VerifyResponse	2
+../Src/008_spi_cmd_handling.c:259:5:main	6
+../Src/008_spi_cmd_handling.c:405:13:SPI_ApplicationEventCallback	1
