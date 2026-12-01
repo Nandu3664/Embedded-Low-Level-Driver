@@ -74,13 +74,13 @@ STM32_Low_Level_Drivers/
 │   ├── inc/
 │   │   ├── stm32f446xx.h
 │   │   ├── stm32f446xx_gpio_driver.h
-│   │   ├── stm32f446xx_usart_driver.h
+│   │   ├── stm32f446xx_uart_driver.h
 │   │   ├── stm32f446xx_spi_driver.h
 │   │   └── stm32f446xx_i2c_driver.h
 │   │
 │   └── src/
 │       ├── stm32f446xx_gpio_driver.c
-│       ├── stm32f446xx_usart_driver.c
+│       ├── stm32f446xx_uart_driver.c
 │       ├── stm32f446xx_spi_driver.c
 │       └── stm32f446xx_i2c_driver.c
 │
